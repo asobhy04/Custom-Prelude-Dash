@@ -1,0 +1,14 @@
+[Unit]
+Description=Prelude digital dash
+After=multi-user.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/prelude_dash/pi
+Environment=SDL_VIDEODRIVER=kmsdrm
+ExecStart=/usr/bin/python3 /home/pi/prelude_dash/pi/dash.py
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

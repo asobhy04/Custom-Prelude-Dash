@@ -1,0 +1,442 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1800' height='1475' viewBox='0 0 1800 1475'>
+<rect width='1800' height='1475' fill='white'/>
+<text x='40' y='48' font-family='DejaVu Sans, Arial, sans-serif' font-size='28' fill='#1d2330' text-anchor='start' font-weight='bold'>Prelude Dash — Connection Map (cluster to screen)</text>
+<text x='40' y='76' font-family='DejaVu Sans, Arial, sans-serif' font-size='14' fill='#6b7280' text-anchor='start' font-weight='normal'>Every wire is numbered; the numbers match the wire list at the bottom. Cluster pins/colors are from the 1994 Prelude Si diagram (main gauge plugs A, B, C) — confirm on your 1992 with a multimeter.</text>
+<rect x='40' y='120' width='280' height='440' rx='10' fill='#fff4e6' stroke='#1d2330' stroke-width='2'/>
+<text x='180.0' y='146' font-family='DejaVu Sans, Arial, sans-serif' font-size='16' fill='#1d2330' text-anchor='middle' font-weight='bold'>Gauge cluster harness</text>
+<text x='180.0' y='164' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='middle' font-weight='normal' font-style='italic'>(plugs into back of cluster)</text>
+<text x='56' y='195' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#1d2330' text-anchor='start' font-weight='bold'>Tach</text>
+<text x='190' y='195' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#d9480f' text-anchor='start' font-weight='bold'>B3</text>
+<text x='304' y='195' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='end' font-weight='normal'>BLU</text>
+<rect x='313' y='183' width='14' height='14' rx='2' fill='white' stroke='#1d2330' stroke-width='1.5'/>
+<text x='56' y='237' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#1d2330' text-anchor='start' font-weight='bold'>VSS (speed)</text>
+<text x='190' y='237' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#d9480f' text-anchor='start' font-weight='bold'>A4</text>
+<text x='304' y='237' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='end' font-weight='normal'>ORG</text>
+<rect x='313' y='225' width='14' height='14' rx='2' fill='white' stroke='#1d2330' stroke-width='1.5'/>
+<text x='56' y='279' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#1d2330' text-anchor='start' font-weight='bold'>Left turn</text>
+<text x='190' y='279' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#d9480f' text-anchor='start' font-weight='bold'>B9</text>
+<text x='304' y='279' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='end' font-weight='normal'>GRN/BLU</text>
+<rect x='313' y='267' width='14' height='14' rx='2' fill='white' stroke='#1d2330' stroke-width='1.5'/>
+<text x='56' y='321' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#1d2330' text-anchor='start' font-weight='bold'>Right turn</text>
+<text x='190' y='321' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#d9480f' text-anchor='start' font-weight='bold'>B10</text>
+<text x='304' y='321' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='end' font-weight='normal'>GRN/YEL</text>
+<rect x='313' y='309' width='14' height='14' rx='2' fill='white' stroke='#1d2330' stroke-width='1.5'/>
+<text x='56' y='363' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#1d2330' text-anchor='start' font-weight='bold'>High beam +</text>
+<text x='190' y='363' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#d9480f' text-anchor='start' font-weight='bold'>B8</text>
+<text x='304' y='363' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='end' font-weight='normal'>RED/YEL</text>
+<rect x='313' y='351' width='14' height='14' rx='2' fill='white' stroke='#1d2330' stroke-width='1.5'/>
+<text x='56' y='405' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#1d2330' text-anchor='start' font-weight='bold'>High beam −</text>
+<text x='190' y='405' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#d9480f' text-anchor='start' font-weight='bold'>B7</text>
+<text x='304' y='405' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='end' font-weight='normal'>RED/BLU</text>
+<rect x='313' y='393' width='14' height='14' rx='2' fill='white' stroke='#1d2330' stroke-width='1.5'/>
+<text x='56' y='447' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#1d2330' text-anchor='start' font-weight='bold'>SRS +12 V</text>
+<text x='190' y='447' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#d9480f' text-anchor='start' font-weight='bold'>C1</text>
+<text x='304' y='447' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='end' font-weight='normal'>YEL</text>
+<rect x='313' y='435' width='14' height='14' rx='2' fill='white' stroke='#1d2330' stroke-width='1.5'/>
+<text x='56' y='489' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#1d2330' text-anchor='start' font-weight='bold'>SRS signal</text>
+<text x='190' y='489' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#d9480f' text-anchor='start' font-weight='bold'>C3</text>
+<text x='304' y='489' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='end' font-weight='normal'>BLU</text>
+<rect x='313' y='477' width='14' height='14' rx='2' fill='white' stroke='#1d2330' stroke-width='1.5'/>
+<text x='56' y='531' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#1d2330' text-anchor='start' font-weight='bold'>Dash lights</text>
+<text x='190' y='531' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#d9480f' text-anchor='start' font-weight='bold'>B1</text>
+<text x='304' y='531' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='end' font-weight='normal'>RED/BLK</text>
+<rect x='313' y='519' width='14' height='14' rx='2' fill='white' stroke='#1d2330' stroke-width='1.5'/>
+<polyline points='280,576 280,584' fill='none' stroke='#495057' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<polyline points='268,584 292,584' fill='none' stroke='#495057' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<polyline points='272,589 288,589' fill='none' stroke='#495057' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<polyline points='276,594 284,594' fill='none' stroke='#495057' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<polyline points='280,576 280,568' fill='none' stroke='#495057' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<text x='56' y='573' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#1d2330' text-anchor='start' font-weight='bold'>Chassis ground</text>
+<text x='56' y='590' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>(ring terminal, bare metal)</text>
+<rect x='470' y='120' width='270' height='540' rx='10' fill='#fff9db' stroke='#1d2330' stroke-width='2'/>
+<text x='605.0' y='146' font-family='DejaVu Sans, Arial, sans-serif' font-size='16' fill='#1d2330' text-anchor='middle' font-weight='bold'>Protection board</text>
+<text x='605.0' y='164' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='middle' font-weight='normal' font-style='italic'>(perfboard, 7 × PC817 circuits)</text>
+<rect x='463' y='183' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='484' y='195' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>J1-1 TACH</text>
+<rect x='463' y='225' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='484' y='237' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>J1-2 VSS</text>
+<rect x='463' y='267' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='484' y='279' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>J1-3 LEFT</text>
+<rect x='463' y='309' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='484' y='321' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>J1-4 RIGHT</text>
+<rect x='463' y='351' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='484' y='363' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>J1-5 HIGH+</text>
+<rect x='463' y='393' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='484' y='405' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>J1-6 HIGH−</text>
+<rect x='463' y='435' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='484' y='447' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>J1-7 SRS+</text>
+<rect x='463' y='477' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='484' y='489' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>J1-8 SRS−</text>
+<rect x='463' y='519' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='484' y='531' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>J1-9 LIGHTS</text>
+<rect x='463' y='561' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='484' y='573' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>J1-10 GND car</text>
+<rect x='733' y='198' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='726' y='210' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='end' font-weight='normal'>TACH J2-1</text>
+<rect x='733' y='245' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='726' y='257' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='end' font-weight='normal'>VSS J2-2</text>
+<rect x='733' y='292' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='726' y='304' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='end' font-weight='normal'>LEFT J2-3</text>
+<rect x='733' y='339' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='726' y='351' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='end' font-weight='normal'>RIGHT J2-4</text>
+<rect x='733' y='386' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='726' y='398' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='end' font-weight='normal'>HIGH J2-5</text>
+<rect x='733' y='433' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='726' y='445' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='end' font-weight='normal'>SRS J2-6</text>
+<rect x='733' y='480' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='726' y='492' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='end' font-weight='normal'>LIGHTS J2-7</text>
+<rect x='733' y='527' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='726' y='539' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='end' font-weight='normal'>GND logic J2-8</text>
+<text x='605.0' y='636' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='middle' font-weight='normal'>J1 = screw terminal (car side)</text>
+<text x='605.0' y='652' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='middle' font-weight='normal'>J2 = pin header (logic side)</text>
+<polyline points='605.0,180 605.0,615' fill='none' stroke='#6b7280' stroke-width='1.5' stroke-linejoin='round' stroke-linecap='round' stroke-dasharray='5 6'/>
+<polyline points='327,190 463,190' fill='none' stroke='#d9480f' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='415.0' cy='190' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='415.0' y='195' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>1</text>
+<polyline points='327,232 463,232' fill='none' stroke='#d9480f' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='415.0' cy='232' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='415.0' y='237' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>2</text>
+<polyline points='327,274 463,274' fill='none' stroke='#d9480f' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='415.0' cy='274' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='415.0' y='279' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>3</text>
+<polyline points='327,316 463,316' fill='none' stroke='#d9480f' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='415.0' cy='316' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='415.0' y='321' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>4</text>
+<polyline points='327,358 463,358' fill='none' stroke='#d9480f' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='415.0' cy='358' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='415.0' y='363' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>5</text>
+<polyline points='327,400 463,400' fill='none' stroke='#d9480f' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='415.0' cy='400' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='415.0' y='405' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>6</text>
+<polyline points='327,442 463,442' fill='none' stroke='#d9480f' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='415.0' cy='442' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='415.0' y='447' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>7</text>
+<polyline points='327,484 463,484' fill='none' stroke='#d9480f' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='415.0' cy='484' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='415.0' y='489' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>8</text>
+<polyline points='327,526 463,526' fill='none' stroke='#d9480f' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='415.0' cy='526' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='415.0' y='531' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>9</text>
+<polyline points='280,568 463,568' fill='none' stroke='#495057' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='415.0' cy='568' r='12' fill='white' stroke='#495057' stroke-width='2.5'/>
+<text x='415.0' y='573' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#495057' text-anchor='middle' font-weight='bold'>10</text>
+<rect x='860' y='150' width='180' height='450' rx='10' fill='#0b7285' stroke='#1d2330' stroke-width='2'/>
+<text x='950.0' y='400' font-family='DejaVu Sans, Arial, sans-serif' font-size='20' fill='white' text-anchor='middle' font-weight='bold'>Arduino</text>
+<text x='950.0' y='424' font-family='DejaVu Sans, Arial, sans-serif' font-size='20' fill='white' text-anchor='middle' font-weight='bold'>Nano</text>
+<rect x='853' y='198' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='874' y='210' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='start' font-weight='bold'>D2</text>
+<polyline points='747,205 853,205' fill='none' stroke='#1971c2' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='800.0' cy='205' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='800.0' y='210' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>11</text>
+<rect x='853' y='245' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='874' y='257' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='start' font-weight='bold'>D3</text>
+<polyline points='747,252 853,252' fill='none' stroke='#1971c2' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='800.0' cy='252' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='800.0' y='257' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>12</text>
+<rect x='853' y='292' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='874' y='304' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='start' font-weight='bold'>D4</text>
+<polyline points='747,299 853,299' fill='none' stroke='#1971c2' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='800.0' cy='299' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='800.0' y='304' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>13</text>
+<rect x='853' y='339' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='874' y='351' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='start' font-weight='bold'>D5</text>
+<polyline points='747,346 853,346' fill='none' stroke='#1971c2' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='800.0' cy='346' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='800.0' y='351' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>14</text>
+<rect x='853' y='386' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='874' y='398' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='start' font-weight='bold'>D6</text>
+<polyline points='747,393 853,393' fill='none' stroke='#1971c2' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='800.0' cy='393' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='800.0' y='398' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>15</text>
+<rect x='853' y='433' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='874' y='445' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='start' font-weight='bold'>D7</text>
+<polyline points='747,440 853,440' fill='none' stroke='#1971c2' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='800.0' cy='440' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='800.0' y='445' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>16</text>
+<rect x='853' y='480' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='874' y='492' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='start' font-weight='bold'>D8</text>
+<polyline points='747,487 853,487' fill='none' stroke='#1971c2' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='800.0' cy='487' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='800.0' y='492' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>17</text>
+<rect x='853' y='527' width='14' height='14' rx='2' fill='#ffe066' stroke='#1d2330' stroke-width='1.5'/>
+<text x='874' y='539' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='start' font-weight='bold'>GND</text>
+<polyline points='747,534 853,534' fill='none' stroke='#495057' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='800.0' cy='534' r='12' fill='white' stroke='#495057' stroke-width='2.5'/>
+<text x='800.0' y='539' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#495057' text-anchor='middle' font-weight='bold'>18</text>
+<rect x='1036' y='458' width='22' height='24' rx='3' fill='#ced4da' stroke='#1d2330' stroke-width='1.5'/>
+<text x='1047.0' y='452' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#1d2330' text-anchor='middle' font-weight='bold'></text>
+<text x='1030' y='474' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='white' text-anchor='end' font-weight='bold'>USB</text>
+<text x='1030' y='490' font-family='DejaVu Sans, Arial, sans-serif' font-size='9' fill='#c5f6fa' text-anchor='end' font-weight='normal'>(mini-B or USB-C,</text>
+<text x='1030' y='502' font-family='DejaVu Sans, Arial, sans-serif' font-size='9' fill='#c5f6fa' text-anchor='end' font-weight='normal'>depends on board)</text>
+<rect x='1150' y='230' width='240' height='270' rx='10' fill='#2f9e44' stroke='#1d2330' stroke-width='2'/>
+<text x='1270.0' y='350' font-family='DejaVu Sans, Arial, sans-serif' font-size='20' fill='white' text-anchor='middle' font-weight='bold'>Raspberry Pi</text>
+<text x='1270.0' y='372' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#d3f9d8' text-anchor='middle' font-weight='normal'>(Pi 4 shown)</text>
+<rect x='1132' y='456' width='22' height='28' rx='3' fill='#adb5bd' stroke='#1d2330' stroke-width='1.5'/>
+<text x='1143.0' y='450' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#1d2330' text-anchor='middle' font-weight='bold'></text>
+<text x='1160' y='475' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='start' font-weight='bold'>USB-A</text>
+<rect x='1386' y='281' width='20' height='18' rx='3' fill='#adb5bd' stroke='#1d2330' stroke-width='1.5'/>
+<text x='1396.0' y='275' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#1d2330' text-anchor='middle' font-weight='bold'></text>
+<text x='1380' y='295' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='end' font-weight='bold'>micro-HDMI 0</text>
+<rect x='1256.0' y='496' width='28' height='14' rx='3' fill='#adb5bd' stroke='#1d2330' stroke-width='1.5'/>
+<text x='1270.0' y='490' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#1d2330' text-anchor='middle' font-weight='bold'></text>
+<text x='1270.0' y='488' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='middle' font-weight='bold'>USB-C power</text>
+<polyline points='1058,470 1132,470' fill='none' stroke='#7048e8' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='1095.0' cy='470' r='12' fill='white' stroke='#7048e8' stroke-width='2.5'/>
+<text x='1095.0' y='475' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#7048e8' text-anchor='middle' font-weight='bold'>19</text>
+<text x='1095.0' y='450' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#7048e8' text-anchor='middle' font-weight='bold'>USB cable</text>
+<rect x='1500' y='230' width='270' height='270' rx='10' fill='#212529' stroke='#1d2330' stroke-width='2'/>
+<rect x='1610' y='246' width='144' height='238' rx='4' fill='#0b0d12'/>
+<rect x='1630' y='470' width='10.0' height='9' fill='#3cf5cd'/>
+<rect x='1630' y='458' width='11.6' height='9' fill='#3cf5cd'/>
+<rect x='1630' y='446' width='13.2' height='9' fill='#3cf5cd'/>
+<rect x='1630' y='434' width='14.8' height='9' fill='#3cf5cd'/>
+<rect x='1630' y='422' width='16.4' height='9' fill='#3cf5cd'/>
+<rect x='1630' y='410' width='18.0' height='9' fill='#3cf5cd'/>
+<rect x='1630' y='398' width='19.6' height='9' fill='#3cf5cd'/>
+<rect x='1630' y='386' width='21.200000000000003' height='9' fill='#3cf5cd'/>
+<rect x='1630' y='374' width='22.8' height='9' fill='#3cf5cd'/>
+<rect x='1630' y='362' width='24.4' height='9' fill='#3cf5cd'/>
+<rect x='1630' y='350' width='26.0' height='9' fill='#3cf5cd'/>
+<rect x='1630' y='338' width='27.6' height='9' fill='#3cf5cd'/>
+<rect x='1630' y='326' width='29.200000000000003' height='9' fill='#5c1a12'/>
+<rect x='1630' y='314' width='30.8' height='9' fill='#5c1a12'/>
+<rect x='1630' y='302' width='32.400000000000006' height='9' fill='#5c1a12'/>
+<rect x='1630' y='290' width='34.0' height='9' fill='#5c1a12'/>
+<rect x='1630' y='278' width='35.6' height='9' fill='#5c1a12'/>
+<rect x='1630' y='266' width='37.2' height='9' fill='#5c1a12'/>
+<text x='1720' y='300' font-family='DejaVu Sans, Arial, sans-serif' font-size='26' fill='#3cf5cd' text-anchor='middle' font-weight='bold'>72</text>
+<text x='1635.0' y='206' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='#1d2330' text-anchor='middle' font-weight='bold'>Waveshare 11.9" HDMI LCD</text>
+<text x='1635.0' y='222' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='middle' font-weight='normal'>320 × 1480 panel, mounted sideways</text>
+<rect x='1484' y='280' width='20' height='20' rx='3' fill='#adb5bd' stroke='#1d2330' stroke-width='1.5'/>
+<text x='1494.0' y='274' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#1d2330' text-anchor='middle' font-weight='bold'></text>
+<text x='1512' y='295' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='start' font-weight='bold'>HDMI</text>
+<rect x='1484' y='408' width='20' height='24' rx='3' fill='#adb5bd' stroke='#1d2330' stroke-width='1.5'/>
+<text x='1494.0' y='402' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#1d2330' text-anchor='middle' font-weight='bold'></text>
+<text x='1512' y='425' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='white' text-anchor='start' font-weight='bold'>USB</text>
+<text x='1512' y='441' font-family='DejaVu Sans, Arial, sans-serif' font-size='10' fill='#adb5bd' text-anchor='start' font-weight='normal'>(power)</text>
+<polyline points='1406,290 1484,290' fill='none' stroke='#7048e8' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='1445.0' cy='290' r='12' fill='white' stroke='#7048e8' stroke-width='2.5'/>
+<text x='1445.0' y='295' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#7048e8' text-anchor='middle' font-weight='bold'>20</text>
+<text x='1445.0' y='270' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#7048e8' text-anchor='middle' font-weight='bold'>HDMI</text>
+<text x='1770' y='524' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='end' font-weight='normal' font-style='italic'>Brightness: ON/OFF button on the back</text>
+<text x='1770' y='540' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='end' font-weight='normal' font-style='italic'>of the screen (long-press).</text>
+<rect x='40' y='700' width='1730' height='180' rx='10' fill='#fff5f5' stroke='#ffc9c9' stroke-width='2'/>
+<text x='56' y='724' font-family='DejaVu Sans, Arial, sans-serif' font-size='14' fill='#c92a2a' text-anchor='start' font-weight='bold'>POWER</text>
+<rect x='470' y='740' width='270' height='80' rx='10' fill='white' stroke='#1d2330' stroke-width='2'/>
+<text x='605' y='772' font-family='DejaVu Sans, Arial, sans-serif' font-size='14' fill='#1d2330' text-anchor='middle' font-weight='bold'>Fuse box: ACC/IGN slot</text>
+<text x='605' y='792' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='middle' font-weight='normal'>fuse tap + 3 A inline fuse</text>
+<rect x='1150' y='740' width='240' height='80' rx='10' fill='white' stroke='#1d2330' stroke-width='2'/>
+<text x='1270.0' y='772' font-family='DejaVu Sans, Arial, sans-serif' font-size='14' fill='#1d2330' text-anchor='middle' font-weight='bold'>12 V → 5 V buck (5 A)</text>
+<text x='1270.0' y='792' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='middle' font-weight='normal'>two 5 V outputs: Pi + screen</text>
+<polyline points='740,770 1150,770' fill='none' stroke='#c92a2a' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='970' cy='770' r='12' fill='white' stroke='#c92a2a' stroke-width='2.5'/>
+<text x='970' y='775' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#c92a2a' text-anchor='middle' font-weight='bold'>22</text>
+<text x='970' y='754' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#c92a2a' text-anchor='middle' font-weight='bold'>+12 V switched</text>
+<polyline points='1180,820 1180,834' fill='none' stroke='#495057' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'/>
+<polyline points='1180,834 1180,842' fill='none' stroke='#495057' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<polyline points='1168,842 1192,842' fill='none' stroke='#495057' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<polyline points='1172,847 1188,847' fill='none' stroke='#495057' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<polyline points='1176,852 1184,852' fill='none' stroke='#495057' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='1146' cy='830' r='12' fill='white' stroke='#495057' stroke-width='2.5'/>
+<text x='1146' y='835' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#495057' text-anchor='middle' font-weight='bold'>23</text>
+<text x='1200' y='852' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>chassis ground</text>
+<polyline points='1390,780 1445.0,780 1445.0,420 1484,420' fill='none' stroke='#c92a2a' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='1445.0' cy='480' r='12' fill='white' stroke='#c92a2a' stroke-width='2.5'/>
+<text x='1445.0' y='485' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#c92a2a' text-anchor='middle' font-weight='bold'>21</text>
+<text x='1455.0' y='772' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#c92a2a' text-anchor='start' font-weight='bold'>+5 V via USB pigtail</text>
+<polyline points='1270.0,740 1270.0,510' fill='none' stroke='#c92a2a' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='1294.0' cy='600' r='12' fill='white' stroke='#c92a2a' stroke-width='2.5'/>
+<text x='1294.0' y='605' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#c92a2a' text-anchor='middle' font-weight='bold'>24</text>
+<text x='1256.0' y='640' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#c92a2a' text-anchor='end' font-weight='bold'>+5 V via USB-C pigtail</text>
+<text x='40' y='936' font-family='DejaVu Sans, Arial, sans-serif' font-size='20' fill='#1d2330' text-anchor='start' font-weight='bold'>Wire list</text>
+<rect x='40' y='950' width='855' height='30' fill='#1d2330'/>
+<text x='50' y='970' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='white' text-anchor='start' font-weight='bold'>#</text>
+<text x='90' y='970' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='white' text-anchor='start' font-weight='bold'>From</text>
+<text x='305' y='970' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='white' text-anchor='start' font-weight='bold'>To</text>
+<text x='490' y='970' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='white' text-anchor='start' font-weight='bold'>Wire</text>
+<text x='595' y='970' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='white' text-anchor='start' font-weight='bold'>Notes</text>
+<rect x='40' y='980' width='855' height='36' fill='white' stroke='#e9ecef'/>
+<circle cx='62' cy='998' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='62' y='1003' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>1</text>
+<text x='90' y='1003' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Cluster B3 · BLU (tach)</text>
+<text x='305' y='1003' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Board J1-1 TACH</text>
+<text x='490' y='1003' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>22 AWG</text>
+<text x='595' y='1003' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>From ignition module; ~27 Hz at idle</text>
+<rect x='40' y='1016' width='855' height='36' fill='#f8f9fa' stroke='#e9ecef'/>
+<circle cx='62' cy='1034' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='62' y='1039' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>2</text>
+<text x='90' y='1039' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Cluster A4 · ORG (VSS)</text>
+<text x='305' y='1039' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Board J1-2 VSS</text>
+<text x='490' y='1039' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>22 AWG</text>
+<text x='595' y='1039' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>Speed sensor pulses</text>
+<rect x='40' y='1052' width='855' height='36' fill='white' stroke='#e9ecef'/>
+<circle cx='62' cy='1070' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='62' y='1075' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>3</text>
+<text x='90' y='1075' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Cluster B9 · GRN/BLU</text>
+<text x='305' y='1075' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Board J1-3 LEFT</text>
+<text x='490' y='1075' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>22 AWG</text>
+<text x='595' y='1075' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>+12 V when flashing</text>
+<rect x='40' y='1088' width='855' height='36' fill='#f8f9fa' stroke='#e9ecef'/>
+<circle cx='62' cy='1106' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='62' y='1111' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>4</text>
+<text x='90' y='1111' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Cluster B10 · GRN/YEL</text>
+<text x='305' y='1111' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Board J1-4 RIGHT</text>
+<text x='490' y='1111' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>22 AWG</text>
+<text x='595' y='1111' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>+12 V when flashing</text>
+<rect x='40' y='1124' width='855' height='36' fill='white' stroke='#e9ecef'/>
+<circle cx='62' cy='1142' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='62' y='1147' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>5</text>
+<text x='90' y='1147' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Cluster B8 · RED/YEL</text>
+<text x='305' y='1147' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Board J1-5 HIGH+</text>
+<text x='490' y='1147' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>22 AWG</text>
+<text x='595' y='1147' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>High beam lamp, + side</text>
+<rect x='40' y='1160' width='855' height='36' fill='#f8f9fa' stroke='#e9ecef'/>
+<circle cx='62' cy='1178' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='62' y='1183' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>6</text>
+<text x='90' y='1183' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Cluster B7 · RED/BLU</text>
+<text x='305' y='1183' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Board J1-6 HIGH−</text>
+<text x='490' y='1183' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>22 AWG</text>
+<text x='595' y='1183' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>High beam lamp, − side</text>
+<rect x='40' y='1196' width='855' height='36' fill='white' stroke='#e9ecef'/>
+<circle cx='62' cy='1214' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='62' y='1219' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>7</text>
+<text x='90' y='1219' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Cluster C1 · YEL</text>
+<text x='305' y='1219' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Board J1-7 SRS+</text>
+<text x='490' y='1219' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>22 AWG</text>
+<text x='595' y='1219' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>+12 V in ON; 10 kΩ on board</text>
+<rect x='40' y='1232' width='855' height='36' fill='#f8f9fa' stroke='#e9ecef'/>
+<circle cx='62' cy='1250' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='62' y='1255' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>8</text>
+<text x='90' y='1255' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Cluster C3 · BLU</text>
+<text x='305' y='1255' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Board J1-8 SRS−</text>
+<text x='490' y='1255' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>22 AWG</text>
+<text x='595' y='1255' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>From SRS unit; at cluster plug only</text>
+<rect x='40' y='1268' width='855' height='36' fill='white' stroke='#e9ecef'/>
+<circle cx='62' cy='1286' r='12' fill='white' stroke='#d9480f' stroke-width='2.5'/>
+<text x='62' y='1291' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#d9480f' text-anchor='middle' font-weight='bold'>9</text>
+<text x='90' y='1291' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Cluster B1 · RED/BLK</text>
+<text x='305' y='1291' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Board J1-9 LIGHTS</text>
+<text x='490' y='1291' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>22 AWG</text>
+<text x='595' y='1291' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>+12 V with parking/headlights</text>
+<rect x='40' y='1304' width='855' height='36' fill='#f8f9fa' stroke='#e9ecef'/>
+<circle cx='62' cy='1322' r='12' fill='white' stroke='#495057' stroke-width='2.5'/>
+<text x='62' y='1327' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#495057' text-anchor='middle' font-weight='bold'>10</text>
+<text x='90' y='1327' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Chassis ground</text>
+<text x='305' y='1327' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Board J1-10 GND car</text>
+<text x='490' y='1327' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>18 AWG</text>
+<text x='595' y='1327' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>Ring terminal on bare metal</text>
+<rect x='40' y='1340' width='855' height='36' fill='white' stroke='#e9ecef'/>
+<circle cx='62' cy='1358' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='62' y='1363' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>11</text>
+<text x='90' y='1363' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Board J2-1 TACH</text>
+<text x='305' y='1363' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Nano D2</text>
+<text x='490' y='1363' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>Dupont</text>
+<text x='595' y='1363' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>Interrupt pin</text>
+<rect x='40' y='1376' width='855' height='36' fill='#f8f9fa' stroke='#e9ecef'/>
+<circle cx='62' cy='1394' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='62' y='1399' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>12</text>
+<text x='90' y='1399' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Board J2-2 VSS</text>
+<text x='305' y='1399' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Nano D3</text>
+<text x='490' y='1399' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>Dupont</text>
+<text x='595' y='1399' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>Interrupt pin</text>
+<rect x='915' y='950' width='855' height='30' fill='#1d2330'/>
+<text x='925' y='970' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='white' text-anchor='start' font-weight='bold'>#</text>
+<text x='965' y='970' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='white' text-anchor='start' font-weight='bold'>From</text>
+<text x='1180' y='970' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='white' text-anchor='start' font-weight='bold'>To</text>
+<text x='1365' y='970' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='white' text-anchor='start' font-weight='bold'>Wire</text>
+<text x='1470' y='970' font-family='DejaVu Sans, Arial, sans-serif' font-size='13' fill='white' text-anchor='start' font-weight='bold'>Notes</text>
+<rect x='915' y='980' width='855' height='36' fill='white' stroke='#e9ecef'/>
+<circle cx='937' cy='998' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='937' y='1003' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>13</text>
+<text x='965' y='1003' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Board J2-3 LEFT</text>
+<text x='1180' y='1003' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Nano D4</text>
+<text x='1365' y='1003' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>Dupont</text>
+<text x='1470' y='1003' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'></text>
+<rect x='915' y='1016' width='855' height='36' fill='#f8f9fa' stroke='#e9ecef'/>
+<circle cx='937' cy='1034' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='937' y='1039' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>14</text>
+<text x='965' y='1039' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Board J2-4 RIGHT</text>
+<text x='1180' y='1039' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Nano D5</text>
+<text x='1365' y='1039' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>Dupont</text>
+<text x='1470' y='1039' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'></text>
+<rect x='915' y='1052' width='855' height='36' fill='white' stroke='#e9ecef'/>
+<circle cx='937' cy='1070' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='937' y='1075' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>15</text>
+<text x='965' y='1075' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Board J2-5 HIGH</text>
+<text x='1180' y='1075' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Nano D6</text>
+<text x='1365' y='1075' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>Dupont</text>
+<text x='1470' y='1075' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'></text>
+<rect x='915' y='1088' width='855' height='36' fill='#f8f9fa' stroke='#e9ecef'/>
+<circle cx='937' cy='1106' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='937' y='1111' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>16</text>
+<text x='965' y='1111' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Board J2-6 SRS</text>
+<text x='1180' y='1111' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Nano D7</text>
+<text x='1365' y='1111' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>Dupont</text>
+<text x='1470' y='1111' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'></text>
+<rect x='915' y='1124' width='855' height='36' fill='white' stroke='#e9ecef'/>
+<circle cx='937' cy='1142' r='12' fill='white' stroke='#1971c2' stroke-width='2.5'/>
+<text x='937' y='1147' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1971c2' text-anchor='middle' font-weight='bold'>17</text>
+<text x='965' y='1147' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Board J2-7 LIGHTS</text>
+<text x='1180' y='1147' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Nano D8</text>
+<text x='1365' y='1147' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>Dupont</text>
+<text x='1470' y='1147' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>Night dimming</text>
+<rect x='915' y='1160' width='855' height='36' fill='#f8f9fa' stroke='#e9ecef'/>
+<circle cx='937' cy='1178' r='12' fill='white' stroke='#495057' stroke-width='2.5'/>
+<text x='937' y='1183' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#495057' text-anchor='middle' font-weight='bold'>18</text>
+<text x='965' y='1183' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Board J2-8 GND logic</text>
+<text x='1180' y='1183' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Nano GND</text>
+<text x='1365' y='1183' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>Dupont</text>
+<text x='1470' y='1183' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>Optocoupler emitters</text>
+<rect x='915' y='1196' width='855' height='36' fill='white' stroke='#e9ecef'/>
+<circle cx='937' cy='1214' r='12' fill='white' stroke='#7048e8' stroke-width='2.5'/>
+<text x='937' y='1219' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#7048e8' text-anchor='middle' font-weight='bold'>19</text>
+<text x='965' y='1219' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Nano USB</text>
+<text x='1180' y='1219' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Pi USB-A</text>
+<text x='1365' y='1219' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>USB cable</text>
+<text x='1470' y='1219' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>Data + powers the Nano</text>
+<rect x='915' y='1232' width='855' height='36' fill='#f8f9fa' stroke='#e9ecef'/>
+<circle cx='937' cy='1250' r='12' fill='white' stroke='#7048e8' stroke-width='2.5'/>
+<text x='937' y='1255' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#7048e8' text-anchor='middle' font-weight='bold'>20</text>
+<text x='965' y='1255' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Pi micro-HDMI 0</text>
+<text x='1180' y='1255' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Screen HDMI</text>
+<text x='1365' y='1255' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>HDMI cable</text>
+<text x='1470' y='1255' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>Pi port 0, next to USB-C</text>
+<rect x='915' y='1268' width='855' height='36' fill='white' stroke='#e9ecef'/>
+<circle cx='937' cy='1286' r='12' fill='white' stroke='#c92a2a' stroke-width='2.5'/>
+<text x='937' y='1291' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#c92a2a' text-anchor='middle' font-weight='bold'>21</text>
+<text x='965' y='1291' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Buck 5 V (2nd output)</text>
+<text x='1180' y='1291' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Screen USB</text>
+<text x='1365' y='1291' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>USB pigtail</text>
+<text x='1470' y='1291' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>Screen power; touch not needed</text>
+<rect x='915' y='1304' width='855' height='36' fill='#f8f9fa' stroke='#e9ecef'/>
+<circle cx='937' cy='1322' r='12' fill='white' stroke='#c92a2a' stroke-width='2.5'/>
+<text x='937' y='1327' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#c92a2a' text-anchor='middle' font-weight='bold'>22</text>
+<text x='965' y='1327' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Fuse tap (ACC/IGN)</text>
+<text x='1180' y='1327' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Buck IN+</text>
+<text x='1365' y='1327' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>18 AWG</text>
+<text x='1470' y='1327' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>3 A inline fuse near the tap</text>
+<rect x='915' y='1340' width='855' height='36' fill='white' stroke='#e9ecef'/>
+<circle cx='937' cy='1358' r='12' fill='white' stroke='#495057' stroke-width='2.5'/>
+<text x='937' y='1363' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#495057' text-anchor='middle' font-weight='bold'>23</text>
+<text x='965' y='1363' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Chassis ground</text>
+<text x='1180' y='1363' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Buck IN−</text>
+<text x='1365' y='1363' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>18 AWG</text>
+<text x='1470' y='1363' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>Same ground point as wire 10</text>
+<rect x='915' y='1376' width='855' height='36' fill='#f8f9fa' stroke='#e9ecef'/>
+<circle cx='937' cy='1394' r='12' fill='white' stroke='#c92a2a' stroke-width='2.5'/>
+<text x='937' y='1399' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#c92a2a' text-anchor='middle' font-weight='bold'>24</text>
+<text x='965' y='1399' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='normal'>Buck OUT+ / OUT−</text>
+<text x='1180' y='1399' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#1d2330' text-anchor='start' font-weight='bold'>Pi USB-C</text>
+<text x='1365' y='1399' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>USB-C pigtail</text>
+<text x='1470' y='1399' font-family='DejaVu Sans, Arial, sans-serif' font-size='11' fill='#6b7280' text-anchor='start' font-weight='normal'>Set buck to 5.1 V before connecting</text>
+<polyline points='40,1451 70,1451' fill='none' stroke='#d9480f' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'/>
+<text x='78' y='1455' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>car signal (12 V side)</text>
+<polyline points='290,1451 320,1451' fill='none' stroke='#1971c2' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'/>
+<text x='328' y='1455' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>logic signal (5 V side)</text>
+<polyline points='540,1451 570,1451' fill='none' stroke='#495057' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'/>
+<text x='578' y='1455' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>ground</text>
+<polyline points='790,1451 820,1451' fill='none' stroke='#c92a2a' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'/>
+<text x='828' y='1455' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>power</text>
+<polyline points='1040,1451 1070,1451' fill='none' stroke='#7048e8' stroke-width='5' stroke-linejoin='round' stroke-linecap='round'/>
+<text x='1078' y='1455' font-family='DejaVu Sans, Arial, sans-serif' font-size='12' fill='#6b7280' text-anchor='start' font-weight='normal'>off-the-shelf cable</text>
+</svg>
